@@ -1,3 +1,9 @@
+## v1.0.22 (2026-12-02)
+
+### Fix
+
+- ontology sources are not complete and mhd-cli client new accession and submit commands have no output file option.
+
 ## v1.0.21 (2026-11-24)
 
 ### Fix
