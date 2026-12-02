@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import os
 import sys
 from pathlib import Path
@@ -7,7 +8,7 @@ from pathlib import Path
 import click
 
 from mhd_model.log_utils import set_basic_logging_config
-from mhd_model.mhd_client import MhdClient, MhdClientError
+from mhd_model.mhd_client import MhdClient, MhdClientError, SubmittedRevision
 
 
 @click.command(name="announce", no_args_is_help=True)
@@ -57,6 +58,11 @@ from mhd_model.mhd_client import MhdClient, MhdClientError
     """,
     required=True,
 )
+@click.option(
+    "--output-file-path",
+    default=None,
+    help="Optional JSON file path to save the submitted revision.",
+)
 @click.pass_context
 def submit_announcement_file_task(
     ctx: click.Context,
@@ -68,12 +74,18 @@ def submit_announcement_file_task(
     announcement_file_path: click.Path,
     max_retries: int = 10,
     sleep_time: int = 10,
+    output_file_path: None | str = None,
 ):
     """Send MHD announcement file to MetabolomicsHub server.
     It sends the file and waits its validation. If the submission is successful,
     it prints submission status (VALID) otherwise prints FAILED
     """
+    if output_file_path and Path(output_file_path).suffix != ".json":
+        click.echo("Output file path must have a .json extension.")
+        sys.exit(1)
+
     set_basic_logging_config()
+    submitted_revision = None
     if not api_token:
         if api_token_file_path and Path(api_token_file_path).exists():
             api_token = Path(api_token_file_path).read_text().strip()
@@ -103,14 +115,29 @@ def submit_announcement_file_task(
             sleep_time=sleep_time,
             file_path=announcement_file_path,
         )
-        click.echo(f"{mhd_id} announcement status: {submitted_revision.status}")
+
+        click.echo(f"{submitted_revision.status}")
         return
     except Exception as ex:
         if isinstance(ex, MhdClientError):
             click.echo(ex.message)
         else:
             click.echo(str(ex))
-
-        click.echo(f"{mhd_id} announcement status: FAILED")
+        submitted_revision = SubmittedRevision(
+            accession=mhd_id or dataset_repository_identifier,
+            status="FAILED",
+            description=str(ex),
+        )
+        click.echo("FAILED")
+    finally:
+        if output_file_path and submitted_revision:
+            output_file = Path(output_file_path)
+            output_file.parent.mkdir(parents=True, exist_ok=True)
+            with output_file.open("w") as f:
+                json.dump(
+                    submitted_revision.model_dump(mode="json", by_alias=True),
+                    f,
+                    indent=2,
+                )
 
     sys.exit(1)

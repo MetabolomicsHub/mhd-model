@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import os
 import sys
 import traceback
@@ -41,6 +42,11 @@ from mhd_model.mhd_client import AccessionType, MhdClient
     """,
     required=True,
 )
+@click.option(
+    "--output-file-path",
+    default=None,
+    help="Optional JSON file path to save the repository identifier and MHD accession.",
+)
 @click.pass_context
 def get_new_accession_task(
     ctx: click.Context,
@@ -48,6 +54,7 @@ def get_new_accession_task(
     accession_type: AccessionType,
     api_token: None | str,
     api_token_file_path: None | str,
+    output_file_path: None | str = None,
 ):
     """Returns MHD accession number for the repository dataset.
     If dataset has already a MHD accession, MHD server will return the registered accession.
@@ -58,6 +65,10 @@ def get_new_accession_task(
     MHD_ASSIGNMENT: MHD accession for MHD datasets or
     Dataset identifier assigned by repository for legacy datasets
     """
+    if output_file_path and Path(output_file_path).suffix != ".json":
+        click.echo("Output file path must have a .json extension.")
+        sys.exit(1)
+
     if not api_token:
         if api_token_file_path and Path(api_token_file_path).exists():
             api_token = Path(api_token_file_path).read_text().strip()
@@ -84,7 +95,19 @@ def get_new_accession_task(
             accession_type=accession_type,
         )
         repo_accession = dataset_repository_identifier
-        click.echo(f"{repo_accession}: {new_accession}")
+        if output_file_path:
+            output_file = Path(output_file_path)
+            output_file.parent.mkdir(parents=True, exist_ok=True)
+            with output_file.open("w") as f:
+                json.dump(
+                    {
+                        "repository_id": repo_accession,
+                        "mhd_id": new_accession,
+                    },
+                    f,
+                    indent=2,
+                )
+        click.echo(f"{new_accession}")
         return
     except Exception:
         traceback.print_exc()

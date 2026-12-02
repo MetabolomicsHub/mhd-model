@@ -77,7 +77,10 @@ class MhdModelValidator:
                 and Path(context.ontology_lookup_file_path).exists()
             )
             if not valid_db_path:
-                logger.warning("%s path is defined but does not exist")
+                logger.warning(
+                    "%s path is defined but does not exist",
+                    context.ontology_lookup_file_path,
+                )
                 if context.ontology_lookup_service_url:
                     context.cv_term_helper = MhdOntologyLookupCvTermHelper(
                         context.ontology_lookup_service_url
@@ -312,7 +315,7 @@ class MhdModelValidator:
                 try:
                     node = IdentifiableMhdModel.model_validate(item)
                     logger.warning(
-                        "%s: '%s' node at index %s is not validated. %s"
+                        "%s: '%s' node at index %s is not validated. %s. "
                         "It is created as basic model and ignored all properties.",
                         node.type_,
                         idx,
