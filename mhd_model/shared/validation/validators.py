@@ -10,8 +10,8 @@ from urllib.parse import urlparse
 import bioregistry
 import httpx2
 import jsonschema
-from reachable import client as reachable_client
 from pydantic import BaseModel, ValidationError
+from reachable import client as reachable_client
 
 from mhd_model.shared.base import CvTerm, CvTermKeyValue, CvTermValue
 from mhd_model.shared.validation.cv_term_helper import (
@@ -325,7 +325,7 @@ class ProfileValidationGroupValidator(BaseProfileValidator):
         cv_term_helper: BaseCvTermHelper,
         validators: dict[str, BaseProfileValidator],
         ftp_client_pool: dict[str, FTP],
-        url_client: reachable.client.Client,
+        url_client: reachable_client.Client,
     ) -> None:
         super().__init__(cv_term_helper)
         self.ftp_client_pool = ftp_client_pool
@@ -533,7 +533,7 @@ class AccessibleURIValidator(BaseProfileValidator):
         self,
         cv_term_helper: BaseCvTermHelper,
         ftp_client_pool: dict[str, FTP],
-        url_client: reachable.client.Client,
+        url_client: reachable_client.Client,
     ) -> None:
         super().__init__(cv_term_helper)
         self.ftp_client_pool = ftp_client_pool
