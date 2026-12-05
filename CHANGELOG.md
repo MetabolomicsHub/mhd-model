@@ -1,3 +1,10 @@
+## v1.0.23 (2026-12-05)
+
+### Fix
+
+- type error
+- molecular entitiy identifier validation error
+
 ## v1.0.22 (2026-12-02)
 
 ### Fix
