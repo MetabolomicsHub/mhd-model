@@ -44,7 +44,8 @@ dev = [
     "pytest-cov>=6.2.1",
     "mkdocs-mermaid2-plugin>=1.2.3",
     "pymdown-extensions>=11.0.1",
-    "setuptools>=83.0.0"
+    "setuptools>=83.0.0",
+    "ty>=1.0.0",
 ]
 
 [tool.uv]

@@ -3,7 +3,7 @@
     {
       "name": "ADDICTO",
       "file": "http://addictovocab.org/addicto.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Addiction Ontology",
       "details": "The Addiction Ontology (AddictO) is an ontology being developed all aspects of addiction research.",
       "prefix": "http://addictovocab.org/ADDICTO_"
@@ -19,7 +19,7 @@
     {
       "name": "AEO",
       "file": "http://purl.obolibrary.org/obo/aeo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Anatomical Entity Ontology",
       "details": "AEO is an ontology of anatomical structures that expands CARO, the Common Anatomy Reference Ontology",
       "prefix": "http://purl.obolibrary.org/obo/AEO_"
@@ -43,7 +43,7 @@
     {
       "name": "AGRO",
       "file": "http://purl.obolibrary.org/obo/agro.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Agronomy Ontology",
       "details": "Ontology of agronomic practices, agronomic techniques, and agronomic variables used in agronomic experiments",
       "prefix": "http://purl.obolibrary.org/obo/AGRO_"
@@ -67,7 +67,7 @@
     {
       "name": "AMPHX",
       "file": "http://purl.obolibrary.org/obo/amphx.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Amphioxus Development and Anatomy Ontology",
       "details": "An ontology for the development and anatomy of Amphioxus (Branchiostoma lanceolatum).",
       "prefix": "http://purl.obolibrary.org/obo/AMPHX_"
@@ -83,7 +83,7 @@
     {
       "name": "APO",
       "file": "http://purl.obolibrary.org/obo/apo.owl",
-      "version": "2026-10-30",
+      "version": "2026-11-30",
       "description": "Ascomycete phenotype ontology",
       "details": "A structured controlled vocabulary for the phenotypes of Ascomycete fungi",
       "prefix": "http://purl.obolibrary.org/obo/APO_"
@@ -107,7 +107,7 @@
     {
       "name": "BCGO",
       "file": "http://purl.obolibrary.org/obo/bcgo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Beta Cell Genomics Ontology",
       "details": "An application ontology built for beta cell genomics studies.",
       "prefix": "http://purl.obolibrary.org/obo/BCGO_"
@@ -115,7 +115,7 @@
     {
       "name": "BCIO",
       "file": "http://humanbehaviourchange.org/ontology/bcio.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "The Behaviour Change Intervention Ontology",
       "details": "The Behaviour Change Intervention Ontology is an ontology for all aspects of human behaviour change interventions and their evaluation.",
       "prefix": "http://humanbehaviourchange.org/ontology/BCIO_"
@@ -131,7 +131,7 @@
     {
       "name": "BFO",
       "file": "http://purl.obolibrary.org/obo/bfo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Basic Formal Ontology",
       "details": "The upper level ontology upon which OBO Foundry ontologies are built.",
       "prefix": "http://purl.obolibrary.org/obo/BFO_"
@@ -139,7 +139,7 @@
     {
       "name": "BIOLINK",
       "file": "https://w3id.org/biolink/biolink-model.owl.ttl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "",
       "details": "",
       "prefix": ""
@@ -163,7 +163,7 @@
     {
       "name": "BTO",
       "file": "http://purl.obolibrary.org/obo/bto.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "BRENDA tissue / enzyme source",
       "details": "A structured controlled vocabulary for the source of an enzyme comprising tissues, cell lines, cell types and cell cultures.",
       "prefix": "http://purl.obolibrary.org/obo/BTO_"
@@ -187,7 +187,7 @@
     {
       "name": "CCF",
       "file": "http://purl.humanatlas.io/vocab/ccf",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Human Reference Atlas Common Coordinate Framework Ontology",
       "details": "The Common Coordinate Framework (CCF) Ontology is an application ontology built to support the development of the Human Reference Atlas (HRA).  It unifies vocabulary for HRA construction and usage—making it possible to ingest external data sources; supporting uniform tissue sample registration that includes the spatial positioning and semantic annotations within 3D reference organs; and supporting user-formulated cross-domain queries over tissue donor properties, anatomical structures, cell types, biomarkers, and 3D space. The CCF Ontology consists of three major ontologies. The Biological Structure Ontology records anatomical structures, cell types, and biomarkers (ASCT+B) and the relationships between them.  The ASCT+B tables are authored by human experts using templated Google Sheets. The biomarkers, cell types, and anatomical structures are mapped to existing ontologies (Uberon/FMA, CL, HGNC) whenever possible.  All relationships between anatomical structures and from cell types to anatomical structures are valid Uberon and CL relationships. The Spatial Ontology defines the shape, size, location, and rotation of experimental tissue and data major anatomical structures in the 3D Reference Object Library. The Specimen Ontology captures the sex, age, and other information on donors that provided tissue data used in the construction of the HRA.",
       "prefix": "https://purl.org/ccf/"
@@ -195,7 +195,7 @@
     {
       "name": "CCO",
       "file": "http://purl.obolibrary.org/obo/cco",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Cell Cycle Ontology",
       "details": "The Cell Cycle Ontology extends existing ontologies for cell cycle knowledge building a resource that integrates and manages knowledge about the cell cycle components and regulatory aspects.",
       "prefix": "http://purl.obolibrary.org/obo/CCO_"
@@ -203,7 +203,7 @@
     {
       "name": "CDAO",
       "file": "http://purl.obolibrary.org/obo/cdao.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Comparative Data Analysis Ontology",
       "details": "a formalization of concepts and relations relevant to evolutionary comparative analysis",
       "prefix": "http://purl.obolibrary.org/obo/CDAO_"
@@ -211,7 +211,7 @@
     {
       "name": "CDNO",
       "file": "http://purl.obolibrary.org/obo/cdno.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Compositional Dietary Nutrition Ontology",
       "details": "CDNO provides structured terminologies to describe nutritional attributes of material entities that contribute to human diet.",
       "prefix": "http://purl.obolibrary.org/obo/CDNO_"
@@ -219,7 +219,7 @@
     {
       "name": "CEPH",
       "file": "http://purl.obolibrary.org/obo/ceph.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Cephalopod Ontology",
       "details": "An anatomical and developmental ontology for cephalopods",
       "prefix": "http://purl.obolibrary.org/obo/CEPH_"
@@ -227,7 +227,7 @@
     {
       "name": "CHEBI",
       "file": "http://purl.obolibrary.org/obo/chebi.owl",
-      "version": "257",
+      "version": "258",
       "description": "Chemical Entities of Biological Interest",
       "details": "A structured classification of molecular entities of biological interest focusing on 'small' chemical compounds.",
       "prefix": "http://purl.obolibrary.org/obo/CHEBI_"
@@ -275,7 +275,7 @@
     {
       "name": "CIO",
       "file": "http://purl.obolibrary.org/obo/cio.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Confidence Information Ontology",
       "details": "An ontology to capture confidence information about annotations.",
       "prefix": "http://purl.obolibrary.org/obo/CIO_"
@@ -307,7 +307,7 @@
     {
       "name": "CLYH",
       "file": "http://purl.obolibrary.org/obo/clyh.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Clytia hemisphaerica Development and Anatomy Ontology",
       "details": "The Clytia hemisphaerica Development and Anatomy Ontology (CLYH) describes the anatomical and developmental features of the Clytia hemisphaerica life cycle.",
       "prefix": "http://purl.obolibrary.org/obo/CLYH_"
@@ -315,7 +315,7 @@
     {
       "name": "CMEO",
       "file": "http://purl.obolibrary.org/obo/cmeo.owl",
-      "version": "2026-11-04",
+      "version": "2026-12-04",
       "description": "Clinical Metadata Exploration Ontology",
       "details": "CMEO (Clinical Metadata Exploration Ontology) is a semantic model for representing and querying clinical cohort study metadata to support cross-study discovery and metadata-driven harmonization.",
       "prefix": "http://purl.obolibrary.org/obo/CMEO_"
@@ -323,7 +323,7 @@
     {
       "name": "CMO",
       "file": "http://purl.obolibrary.org/obo/cmo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Clinical measurement ontology",
       "details": "Morphological and physiological measurement records generated from clinical and model organism research and health programs.",
       "prefix": "http://purl.obolibrary.org/obo/CMO_"
@@ -331,7 +331,7 @@
     {
       "name": "CMPO",
       "file": "http://www.ebi.ac.uk/cmpo",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Cellular Microscopy Phenotype Ontology",
       "details": "CMPO is a species neutral ontology for describing general phenotypic observations relating to the whole cell, cellular components, cellular processes and cell populations.",
       "prefix": "http://www.ebi.ac.uk/cmpo/CMPO_"
@@ -387,7 +387,7 @@
     {
       "name": "CRO",
       "file": "http://purl.obolibrary.org/obo/cro.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Contributor Role Ontology",
       "details": "A classification of the diverse roles performed in the work leading to a published research output in the sciences. Its purpose to provide transparency in contributions to scholarly published work, to enable improved systems of attribution, credit, and accountability.",
       "prefix": "http://purl.obolibrary.org/obo/CRO_"
@@ -403,7 +403,7 @@
     {
       "name": "CTENO",
       "file": "http://purl.obolibrary.org/obo/cteno.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Ctenophore Ontology",
       "details": "An anatomical and developmental ontology for ctenophores (Comb Jellies)",
       "prefix": "http://purl.obolibrary.org/obo/CTENO_"
@@ -427,7 +427,7 @@
     {
       "name": "DC",
       "file": "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_elements.rdf",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "",
       "details": "",
       "prefix": "http://purl.org/dc/elements/1.1/"
@@ -435,7 +435,7 @@
     {
       "name": "DCTERMS",
       "file": "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.rdf",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "",
       "details": "",
       "prefix": "http://purl.org/dc/terms/"
@@ -443,7 +443,7 @@
     {
       "name": "DDANAT",
       "file": "http://purl.obolibrary.org/obo/ddanat.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Dictyostelium discoideum anatomy",
       "details": "A structured controlled vocabulary of the anatomy of the slime-mold Dictyostelium discoideum",
       "prefix": "http://purl.obolibrary.org/obo/DDANAT_"
@@ -491,7 +491,7 @@
     {
       "name": "DOID",
       "file": "https://purl.obolibrary.org/obo/doid/translations/doid-international.owl",
-      "version": "2026-10-29",
+      "version": "2026-11-30",
       "description": "Human Disease Ontology",
       "details": "An ontology for describing the classification of human diseases organized by etiology.",
       "prefix": ""
@@ -499,7 +499,7 @@
     {
       "name": "DPO",
       "file": "http://purl.obolibrary.org/obo/dpo.owl",
-      "version": "2026-11-02",
+      "version": "2026-11-27",
       "description": "Drosophila Phenotype Ontology",
       "details": "An ontology of commonly encountered and/or high level Drosophila phenotypes.",
       "prefix": "http://purl.obolibrary.org/obo/DPO_"
@@ -515,7 +515,7 @@
     {
       "name": "DUO",
       "file": "http://purl.obolibrary.org/obo/duo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Data Use Ontology",
       "details": "DUO is an ontology which represent data use conditions.",
       "prefix": "http://purl.obolibrary.org/obo/DUO_"
@@ -523,7 +523,7 @@
     {
       "name": "ECAO",
       "file": "http://purl.obolibrary.org/obo/ecao.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "The Echinoderm Anatomy and Development Ontology",
       "details": "An ontology for the development and anatomy of the different species of the phylum Echinodermata (NCBITaxon:7586).",
       "prefix": "http://purl.obolibrary.org/obo/ECAO_"
@@ -547,7 +547,7 @@
     {
       "name": "ECO",
       "file": "http://purl.obolibrary.org/obo/eco.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Evidence and Conclusion Ontology",
       "details": "An ontology for experimental and other evidence statements.",
       "prefix": "http://purl.obolibrary.org/obo/ECO_"
@@ -579,7 +579,7 @@
     {
       "name": "EHDAA2",
       "file": "http://purl.obolibrary.org/obo/ehdaa2.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Human developmental anatomy, abstract",
       "details": "A structured controlled vocabulary of stage-specific anatomical structures of the developing human.",
       "prefix": "http://purl.obolibrary.org/obo/EHDAA2_"
@@ -587,7 +587,7 @@
     {
       "name": "EMAPA",
       "file": "http://purl.obolibrary.org/obo/emapa.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Mouse Developmental Anatomy Ontology",
       "details": "An ontology for mouse anatomy covering embryonic development and postnatal stages.",
       "prefix": "http://purl.obolibrary.org/obo/EMAPA_"
@@ -595,7 +595,7 @@
     {
       "name": "EMAP",
       "file": "http://purl.obolibrary.org/obo/emap.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Mouse gross anatomy and development, timed",
       "details": "A structured controlled vocabulary of stage-specific anatomical structures of the mouse (Mus).",
       "prefix": "http://purl.obolibrary.org/obo/EMAP_"
@@ -627,7 +627,7 @@
     {
       "name": "ENSEMBLGLOSSARY",
       "file": "http://ensembl.org/glossary",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Ensembl Glossary",
       "details": "The Ensembl glossary lists the terms, data types and file types that are used in Ensembl and describes how they are used.",
       "prefix": "http://ensembl.org/glossary/ENSGLOSS_"
@@ -667,7 +667,7 @@
     {
       "name": "EXMO",
       "file": "http://purl.obolibrary.org/obo/exmo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Exercise Medicine Ontology",
       "details": "A core reference ontology built upon BFO about exercise medicine and it contains the related terms for healthy people, people with chronic conditions and people living with diability to exercise.",
       "prefix": "http://purl.obolibrary.org/obo/EXMO_"
@@ -683,7 +683,7 @@
     {
       "name": "FAO",
       "file": "http://purl.obolibrary.org/obo/fao.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Fungal gross anatomy",
       "details": "A structured controlled vocabulary for the anatomy of fungi.",
       "prefix": "http://purl.obolibrary.org/obo/FAO_"
@@ -699,7 +699,7 @@
     {
       "name": "FBBT",
       "file": "http://purl.obolibrary.org/obo/fbbt.owl",
-      "version": "2026-11-02",
+      "version": "2026-11-26",
       "description": "Drosophila gross anatomy",
       "details": "An ontology representing the gross anatomy of Drosophila melanogaster.",
       "prefix": "http://purl.obolibrary.org/obo/FBBT_"
@@ -707,7 +707,7 @@
     {
       "name": "FBCV",
       "file": "http://purl.obolibrary.org/obo/fbcv.owl",
-      "version": "2026-11-02",
+      "version": "2026-11-27",
       "description": "FlyBase Controlled Vocabulary",
       "details": "A structured controlled vocabulary used for various aspects of annotation by FlyBase.",
       "prefix": "http://purl.obolibrary.org/obo/FBCV_"
@@ -755,7 +755,7 @@
     {
       "name": "FOBI",
       "file": "http://purl.obolibrary.org/obo/fobi.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Food-Biomarker Ontology",
       "details": "FOBI (Food-Biomarker Ontology) is an ontology to represent food intake data and associate it with metabolomic data",
       "prefix": "http://purl.obolibrary.org/obo/FOBI_"
@@ -795,7 +795,7 @@
     {
       "name": "GAZ",
       "file": "http://purl.obolibrary.org/obo/gaz.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Gazetteer",
       "details": "A gazetteer constructed on ontological principles. The countries are actively maintained.",
       "prefix": "http://purl.obolibrary.org/obo/GAZ_"
@@ -803,7 +803,7 @@
     {
       "name": "GECKO",
       "file": "http://purl.obolibrary.org/obo/gecko.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Genomics Cohorts Knowledge Ontology",
       "details": "An ontology to represent genomics cohort attributes",
       "prefix": "http://purl.obolibrary.org/obo/GECKO_"
@@ -835,7 +835,7 @@
     {
       "name": "GEXO",
       "file": "http://www.bio.ntnu.no/ontology/GeXO/gexo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Gene Expression Ontology",
       "details": "Gene Expression Ontology",
       "prefix": "http://purl.obolibrary.org/obo/GeXO_"
@@ -843,7 +843,7 @@
     {
       "name": "GMHO",
       "file": "https://galenos.org.uk/ontologies/gmho.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "GALENOS Mental Health Ontology",
       "details": "The GALENOS Mental Health Ontology (GMHO) is being developed to represent the full range of concepts relevant to mental health. It forms a core component of the Global Alliance for Living Evidence on aNxiety, depressiOn and pSychosis (GALENOS) project, which aims to build a living evidence base for anxiety, depression, and psychosis.\nThe GMHO is designed to structure and organise evidence drawn from multiple living systematic reviews, supporting the creation of a structured data repository that enables clearer synthesis, integration, and retrieval of research findings. Its upper-level framework is intentionally designed for reuse, providing a general foundation for organising evidence across the broader mental health domain.",
       "prefix": "https://galenos.org.uk/ontologies/GMHO_"
@@ -859,7 +859,7 @@
     {
       "name": "GOLD",
       "file": "https://raw.githubusercontent.com/cmungall/gold-ontology/refs/heads/main/gold.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "",
       "details": "",
       "prefix": ""
@@ -875,7 +875,7 @@
     {
       "name": "GSCMIXS",
       "file": "https://w3id.org/mixs",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Minimum Information about any (x) Sequence (MIxS) standard",
       "details": "An OWL representation of the Minimum Information for any (x) Standard (MIxS), managed by the Genomic Standards Consortium. This file is released by the Genomic Standards Consortium (GSC; https://www.gensc.org/) for use by anyone handling data or information about biological sequences.",
       "prefix": "https://w3id.org/mixs/"
@@ -915,7 +915,7 @@
     {
       "name": "HCAO",
       "file": "https://ontology.archive.data.humancellatlas.org/ontologies/hcao",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Human Cell Atlas Ontology",
       "details": "Application ontology for human cell types, anatomy and development stages for the Human Cell Atlas.",
       "prefix": "http://ontology.data.humancellatlas.org/ontologies/HCA_"
@@ -947,7 +947,7 @@
     {
       "name": "HOM",
       "file": "http://purl.obolibrary.org/obo/hom.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Homology Ontology",
       "details": "This ontology represents concepts related to homology, as well as other concepts used to describe similarity and non-homology.",
       "prefix": "http://purl.obolibrary.org/obo/HOM_"
@@ -963,7 +963,7 @@
     {
       "name": "HRA",
       "file": "https://purl.humanatlas.io/collection/hra",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Human Reference Atlas (HRA)",
       "details": "The Human Reference Atlas (HRA) is a comprehensive, high-resolution, three-dimensional atlas of all the cells in the healthy human body. The Human Reference Atlas provides standard terminologies and data structures for describing specimens, biological structures, and spatial positions linked to existing ontologies.",
       "prefix": ""
@@ -979,7 +979,7 @@
     {
       "name": "HSO",
       "file": "http://purl.obolibrary.org/obo/hso.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Health Surveillance Ontology",
       "details": "The health Surveillance Ontology (HSO) focuses on \"surveillance system level data\", that is, data outputs from surveillance activities, such as number of samples collected, cases observed, etc. It aims to support One-Health surveillance, covering animal health, public health and food safety surveillance.",
       "prefix": "http://purl.obolibrary.org/obo/HSO_"
@@ -987,7 +987,7 @@
     {
       "name": "HTN",
       "file": "http://purl.obolibrary.org/obo/htn.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Hypertension Ontology",
       "details": "An ontology for representing clinical data about hypertension, intended to support classification of patients according to various diagnostic guidelines",
       "prefix": "http://purl.obolibrary.org/obo/HTN_"
@@ -1027,7 +1027,7 @@
     {
       "name": "IDOCOVID19",
       "file": "https://raw.githubusercontent.com/infectious-disease-ontology-extensions/ido-covid-19/master/ontology/ido%20covid-19",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "The COVID-19 Infectious Disease Ontology",
       "details": "The COVID-19 Infectious Disease Ontology (IDO-COVID-19) is an extension of the Infectious Disease Ontology (IDO) and the Virus Infectious Disease Ontology (VIDO). IDO-COVID-19 follows OBO Foundry guidelines, employs the Basic Formal Ontology as its starting point, and covers epidemiology, classification, pathogenesis, and treatment of terms used to represent infection by the SARS-CoV-2 virus strain, and the associated COVID-19 disease.",
       "prefix": "http://purl.obolibrary.org/obo/IDO-COVID-19"
@@ -1035,7 +1035,7 @@
     {
       "name": "IDOMAL",
       "file": "http://purl.obolibrary.org/obo/idomal.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Malaria Ontology",
       "details": "An application ontology to cover all aspects of malaria as well as the intervention attempts to control it.",
       "prefix": "http://purl.obolibrary.org/obo/IDOMAL_"
@@ -1091,7 +1091,7 @@
     {
       "name": "LIFESTYLEFACTORS",
       "file": "https://bioportal.bioontology.org/ontologies/LSFO",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Lifestyle Factors Ontology",
       "details": "In this ontology, we defined nine distinct categories that encompass various aspects of lifestyle factors (LSFs), creating a unified Lifestyle Factors Ontology (LSFO) across these categories. Within the context of lifestyle, we have identified nine categories that can collectively describe all LSFs, namely: 1-Nutrition, a category that covers different branches such as dietary habits, food groups, food processing and preparation, macronutrients, and micronutrients, among others. 2-Socioeconomic factors, which includes social and economic conditions such as income, wealth, education and socioeconomic status. 3-Environmental exposures, includes exposure to various environmental factors, such as air pollution, water quality, and workplace hazards, that can impact an individual’s health. 4-Substance use, covers concepts such as smoking, as well as illicit drug use. 5-Physical activities, includes regular exercise and physically demanding activities like leisure time, occupational, and household physical activities. 6-Non-physical leisure time activities, describes any activity an individual might engage in during their free time that is not a physical activity. 7-Personal care products and cosmetic procedures, covers activities related to hygiene, use of cosmetic and cleaning products as well as invasive procedures that people undergo to improve their appearance, such as cosmetic surgery. 8-Sleep, covers sleep quality, stages, and habits. 9-Mental health practices, includes the behaviors and habits related to maintaining good mental health and emotional well-being such as meditation, and psychotherapy.",
       "prefix": ""
@@ -1139,7 +1139,7 @@
     {
       "name": "MCO",
       "file": "http://purl.obolibrary.org/obo/mco.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Microbial Conditions Ontology",
       "details": "Microbial Conditions Ontology is an ontology...",
       "prefix": "http://purl.obolibrary.org/obo/MCO_"
@@ -1155,7 +1155,7 @@
     {
       "name": "MEDGEN",
       "file": "https://github.com/monarch-initiative/medgen/releases/latest/download/medgen.ttl.gz",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "",
       "details": "",
       "prefix": ""
@@ -1179,7 +1179,7 @@
     {
       "name": "MFMO",
       "file": "http://purl.obolibrary.org/obo/mfmo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Mammalian Feeding Muscle Ontology",
       "details": "The Mammalian Feeding Muscle Ontology is an antomy ontology for the muscles of the head and neck that participate in feeding, swallowing, and other oral-pharyngeal behaviors.",
       "prefix": "http://purl.obolibrary.org/obo/MFMO_"
@@ -1211,7 +1211,7 @@
     {
       "name": "MIAPA",
       "file": "http://purl.obolibrary.org/obo/miapa.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "MIAPA Ontology",
       "details": "An application ontology to formalize annotation of phylogenetic data.",
       "prefix": "http://purl.obolibrary.org/obo/MIAPA_"
@@ -1227,7 +1227,7 @@
     {
       "name": "MI",
       "file": "http://purl.obolibrary.org/obo/mi.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Molecular Interactions Controlled Vocabulary",
       "details": "A structured controlled vocabulary for the annotation of experiments concerned with protein-protein interactions.",
       "prefix": "http://purl.obolibrary.org/obo/MI_"
@@ -1235,7 +1235,7 @@
     {
       "name": "MIRO",
       "file": "http://purl.obolibrary.org/obo/miro.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Mosquito insecticide resistance",
       "details": "Application ontology for entities related to insecticide resistance in mosquitos",
       "prefix": "http://purl.obolibrary.org/obo/MIRO_"
@@ -1243,7 +1243,7 @@
     {
       "name": "MMO",
       "file": "http://purl.obolibrary.org/obo/mmo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Measurement method ontology",
       "details": "A representation of the variety of methods used to make clinical and phenotype measurements. ",
       "prefix": "http://purl.obolibrary.org/obo/MMO_"
@@ -1259,7 +1259,7 @@
     {
       "name": "MOD",
       "file": "http://purl.obolibrary.org/obo/mod.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Protein modification",
       "details": "PSI-MOD is an ontology consisting of terms that describe protein chemical modifications",
       "prefix": "http://purl.obolibrary.org/obo/MOD_"
@@ -1267,7 +1267,7 @@
     {
       "name": "MONDO",
       "file": "https://purl.obolibrary.org/obo/mondo/mondo-international.owl",
-      "version": "2026-11-03",
+      "version": "2026-12-01",
       "description": "Mondo Disease Ontology",
       "details": "A global community effort to harmonize multiple disease resources to yield a coherent merged ontology.",
       "prefix": ""
@@ -1275,7 +1275,7 @@
     {
       "name": "MOP",
       "file": "http://purl.obolibrary.org/obo/mop.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Molecular Process Ontology",
       "details": "Processes at the molecular level",
       "prefix": "http://purl.obolibrary.org/obo/MOP_"
@@ -1283,7 +1283,7 @@
     {
       "name": "MPATH",
       "file": "http://purl.obolibrary.org/obo/mpath.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Mouse pathology ontology",
       "details": "A structured controlled vocabulary of mutant and transgenic mouse pathology phenotypes",
       "prefix": "http://purl.obolibrary.org/obo/MPATH_"
@@ -1299,7 +1299,7 @@
     {
       "name": "MP",
       "file": "http://purl.obolibrary.org/obo/mp/mp-international.owl",
-      "version": "2026-11-18",
+      "version": "2026-12-03",
       "description": "Mammalian Phenotype Ontology",
       "details": "Standard terms for annotating mammalian phenotypic data.",
       "prefix": "http://purl.obolibrary.org/obo/MP_"
@@ -1323,7 +1323,7 @@
     {
       "name": "MS",
       "file": "http://purl.obolibrary.org/obo/ms.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Mass spectrometry ontology",
       "details": "A structured controlled vocabulary for the annotation of experiments concerned with proteomics mass spectrometry.",
       "prefix": "http://purl.obolibrary.org/obo/MS_"
@@ -1355,7 +1355,7 @@
     {
       "name": "NCRO",
       "file": "http://purl.obolibrary.org/obo/ncro.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Non-Coding RNA Ontology",
       "details": "An ontology for non-coding RNA, both of biological origin, and engineered.",
       "prefix": "http://purl.obolibrary.org/obo/NCRO_"
@@ -1379,7 +1379,7 @@
     {
       "name": "NOMEN",
       "file": "http://purl.obolibrary.org/obo/nomen.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "NOMEN - A nomenclatural ontology for biological names",
       "details": "NOMEN is a nomenclatural ontology for biological names (not concepts).  It encodes the goverened rules of nomenclature.",
       "prefix": "http://purl.obolibrary.org/obo/NOMEN_"
@@ -1475,7 +1475,7 @@
     {
       "name": "OHPI",
       "file": "http://purl.obolibrary.org/obo/ohpi.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Ontology of Host Pathogen Interactions",
       "details": "OHPI is a community-driven ontology of host-pathogen interactions (OHPI) and represents the virulence factors (VFs) and how the mutants of VFs in the Victors database become less virulence inside a host organism or host cells. It is developed to represent manually curated HPI knowledge available in the PHIDIAS resource.",
       "prefix": "http://purl.obolibrary.org/obo/OHPI_"
@@ -1483,7 +1483,7 @@
     {
       "name": "OIO",
       "file": "https://raw.githubusercontent.com/geneontology/go-ontology/master/contrib/oboInOwl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "",
       "details": "",
       "prefix": "http://www.geneontology.org/formats/oboInOwl#"
@@ -1491,7 +1491,7 @@
     {
       "name": "OLATDV",
       "file": "http://purl.obolibrary.org/obo/olatdv.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Medaka Developmental Stages",
       "details": "Life cycle stages for Medaka",
       "prefix": "http://purl.obolibrary.org/obo/OLATDV_"
@@ -1507,7 +1507,7 @@
     {
       "name": "OMIT",
       "file": "http://purl.obolibrary.org/obo/omit.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Ontology for MIRNA Target",
       "details": "Ontology to establish data exchange standards and common data elements in the microRNA (miR) domain",
       "prefix": "http://purl.obolibrary.org/obo/OMIT_"
@@ -1531,7 +1531,7 @@
     {
       "name": "OMP",
       "file": "http://purl.obolibrary.org/obo/omp.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Ontology of Microbial Phenotypes",
       "details": "An ontology of phenotypes covering microbes",
       "prefix": "http://purl.obolibrary.org/obo/OMP_"
@@ -1547,7 +1547,7 @@
     {
       "name": "ONE",
       "file": "http://purl.obolibrary.org/obo/one.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Ontology for Nutritional Epidemiology",
       "details": "An ontology to standardize research output of nutritional epidemiologic studies.",
       "prefix": "http://purl.obolibrary.org/obo/ONE_"
@@ -1563,7 +1563,7 @@
     {
       "name": "ONTOAVIDA",
       "file": "http://purl.obolibrary.org/obo/ontoavida.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "OntoAvida: ontology for Avida digital evolution platform",
       "details": "OntoAvida develops an integrated vocabulary for the description of the most widely-used computational approach for studying evolution using digital organisms (i.e., self-replicating computer programs that evolve within a user-defined computational environment).",
       "prefix": "http://purl.obolibrary.org/obo/ONTOAVIDA_"
@@ -1611,7 +1611,7 @@
     {
       "name": "ORNASEQ",
       "file": "http://purl.obolibrary.org/obo/ornaseq.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Ontology of RNA Sequencing",
       "details": "An application ontology designed to annotate next-generation sequencing experiments performed on RNA.",
       "prefix": "http://purl.obolibrary.org/obo/ORNASEQ_"
@@ -1659,7 +1659,7 @@
     {
       "name": "PBPKO",
       "file": "http://purl.obolibrary.org/obo/pbpko.owl",
-      "version": "2026-07-15",
+      "version": "2026-12-02",
       "description": "Physiologically-Based Pharmacokinetic Ontology",
       "details": "An ontology for modeling and understanding of pharmacokinetics in biological systems.",
       "prefix": "http://purl.obolibrary.org/obo/PBPKO_"
@@ -1675,7 +1675,7 @@
     {
       "name": "PCO",
       "file": "http://purl.obolibrary.org/obo/pco.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Population and Community Ontology",
       "details": "An ontology about groups of interacting organisms such as populations and communities",
       "prefix": "http://purl.obolibrary.org/obo/PCO_"
@@ -1691,7 +1691,7 @@
     {
       "name": "PDUMDV",
       "file": "http://purl.obolibrary.org/obo/pdumdv.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Platynereis Developmental Stages",
       "details": "Life cycle stages for Platynereis dumerilii",
       "prefix": "http://purl.obolibrary.org/obo/PDUMDV_"
@@ -1699,7 +1699,7 @@
     {
       "name": "PECO",
       "file": "http://purl.obolibrary.org/obo/peco.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Plant Experimental Conditions Ontology",
       "details": "A structured, controlled vocabulary which describes the treatments, growing conditions, and/or study types used in plant biology experiments.",
       "prefix": "http://purl.obolibrary.org/obo/PECO_"
@@ -1731,7 +1731,7 @@
     {
       "name": "PLANP",
       "file": "http://purl.obolibrary.org/obo/planp.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Planarian Phenotype Ontology",
       "details": "Planarian Phenotype Ontology is an ontology of phenotypes observed in the planarian Schmidtea mediterranea.",
       "prefix": "http://purl.obolibrary.org/obo/PLANP_"
@@ -1739,7 +1739,7 @@
     {
       "name": "PO",
       "file": "http://purl.obolibrary.org/obo/po.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Plant Ontology",
       "details": "The Plant Ontology is a structured vocabulary and database resource that links plant anatomy, morphology and growth and development to plant genomics data.",
       "prefix": "http://purl.obolibrary.org/obo/PO_"
@@ -1747,7 +1747,7 @@
     {
       "name": "PORO",
       "file": "http://purl.obolibrary.org/obo/poro.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Porifera Ontology",
       "details": "An ontology covering the anatomy of the taxon Porifera (sponges)",
       "prefix": "http://purl.obolibrary.org/obo/PORO_"
@@ -1771,7 +1771,7 @@
     {
       "name": "PRIDE",
       "file": "http://purl.obolibrary.org/obo/pride_cv.obo",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "PRIDE Controlled Vocabulary",
       "details": "The PRIDE PRoteomics IDEntifications (PRIDE) database is a centralized, standards compliant, public data repository for proteomics data, including protein and peptide identifications, post-translational modifications and supporting spectral evidence.",
       "prefix": "http://purl.obolibrary.org/obo/PRIDE_"
@@ -1795,7 +1795,7 @@
     {
       "name": "PR",
       "file": "http://purl.obolibrary.org/obo/pr.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "PRotein Ontology (PRO)",
       "details": "An ontological representation of protein-related entities",
       "prefix": "http://purl.obolibrary.org/obo/PR_"
@@ -1803,7 +1803,7 @@
     {
       "name": "PROV",
       "file": "http://www.w3.org/ns/prov#",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Provenance Ontology (PROV-O)",
       "details": "",
       "prefix": "http://www.bioassayontology.org/bao#"
@@ -1827,7 +1827,7 @@
     {
       "name": "PW",
       "file": "http://purl.obolibrary.org/obo/pw.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Pathway ontology",
       "details": "A controlled vocabulary for annotating gene products to pathways.",
       "prefix": "http://purl.obolibrary.org/obo/PW_"
@@ -1843,7 +1843,7 @@
     {
       "name": "RDFS",
       "file": "https://www.w3.org/2000/01/rdf-schema",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "",
       "details": "",
       "prefix": "http://www.w3.org/2000/01/rdf-schema#"
@@ -1867,7 +1867,7 @@
     {
       "name": "RETO",
       "file": "http://www.bio.ntnu.no/ontology/ReTO/reto.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Regulation of Transcription Ontology",
       "details": "Regulation of Transcription",
       "prefix": "http://purl.obolibrary.org/obo/ReTO_"
@@ -1883,7 +1883,7 @@
     {
       "name": "REXO",
       "file": "http://www.bio.ntnu.no/ontology/ReXO/rexo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Regulation of Gene Expression Ontology",
       "details": "Regulation of Gene Expression",
       "prefix": "http://purl.obolibrary.org/obo/ReXO_"
@@ -1907,7 +1907,7 @@
     {
       "name": "RS",
       "file": "http://purl.obolibrary.org/obo/rs.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Rat Strain Ontology",
       "details": "Ontology of rat strains",
       "prefix": "http://purl.obolibrary.org/obo/RS_"
@@ -1915,7 +1915,7 @@
     {
       "name": "RXNO",
       "file": "http://purl.obolibrary.org/obo/rxno.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Name Reaction Ontology",
       "details": "Connects organic name reactions to their roles in an organic synthesis and to processes in MOP",
       "prefix": "http://purl.obolibrary.org/obo/RXNO_"
@@ -1931,7 +1931,7 @@
     {
       "name": "SCDO",
       "file": "http://purl.obolibrary.org/obo/scdo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Sickle Cell Disease Ontology",
       "details": "An ontology for the standardization of terminology and integration of knowledge about Sickle Cell Disease.",
       "prefix": "http://purl.obolibrary.org/obo/SCDO_"
@@ -1939,7 +1939,7 @@
     {
       "name": "SCHEMAORG_HTTP",
       "file": "https://schema.org/version/latest/schemaorg-all-http.rdf",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "",
       "details": "",
       "prefix": "http://schema.org/"
@@ -1947,7 +1947,7 @@
     {
       "name": "SCHEMAORG_HTTPS",
       "file": "https://schema.org/version/latest/schemaorg-all-https.rdf",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "",
       "details": "",
       "prefix": "https://schema.org/"
@@ -1955,7 +1955,7 @@
     {
       "name": "SEMAPV",
       "file": "https://raw.githubusercontent.com/mapping-commons/semantic-mapping-vocabulary/main/semapv.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Semantic Mapping Vocabulary",
       "details": "The Semantic Mapping Vocabulary (SEMAPV) captures concepts and relations related to semantic matching, including types of matching (e.g. lexical, manually curated), preprocessing methods and specialised mapping relations.",
       "prefix": "https://w3id.org/semapv/vocab/"
@@ -1971,7 +1971,7 @@
     {
       "name": "SHARELOC",
       "file": "https://raw.githubusercontent.com/imodpasteur/ShareLoc.XYZ/ontology/shareloc.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "ShareLoc",
       "details": "",
       "prefix": ""
@@ -1979,7 +1979,7 @@
     {
       "name": "SIBO",
       "file": "http://purl.obolibrary.org/obo/sibo.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Social Insect Behavior Ontology",
       "details": "Social Behavior in insects",
       "prefix": "http://purl.obolibrary.org/obo/SIBO_"
@@ -1995,7 +1995,7 @@
     {
       "name": "SKOS",
       "file": "http://www.w3.org/TR/skos-reference/skos.rdf",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "",
       "details": "",
       "prefix": "http://www.w3.org/2004/02/skos/core#"
@@ -2027,7 +2027,7 @@
     {
       "name": "SO",
       "file": "http://purl.obolibrary.org/obo/so.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Sequence types and features ontology",
       "details": "A structured controlled vocabulary for sequence annotation, for the exchange of annotation data and for the description of sequence objects in databases.",
       "prefix": "http://purl.obolibrary.org/obo/SO_"
@@ -2035,7 +2035,7 @@
     {
       "name": "SPD",
       "file": "http://purl.obolibrary.org/obo/spd.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Spider Ontology",
       "details": "An ontology for spider comparative biology including anatomical parts (e.g. leg, claw), behavior (e.g. courtship, combing) and products (i.g. silk, web, borrow).",
       "prefix": "http://purl.obolibrary.org/obo/SPD_"
@@ -2083,7 +2083,7 @@
     {
       "name": "TADS",
       "file": "http://purl.obolibrary.org/obo/tads.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Tick Anatomy Ontology",
       "details": "The anatomy of the Tick, <i>Families: Ixodidae, Argassidae</i>",
       "prefix": "http://purl.obolibrary.org/obo/TADS_"
@@ -2091,7 +2091,7 @@
     {
       "name": "TAO",
       "file": "http://purl.obolibrary.org/obo/tao.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Teleost Anatomy Ontology",
       "details": "Multispecies fish anatomy ontology. Originally seeded from ZFA, but intended to cover terms relevant to other taxa",
       "prefix": "http://purl.obolibrary.org/obo/TAO_"
@@ -2099,7 +2099,7 @@
     {
       "name": "TAXRANK",
       "file": "http://purl.obolibrary.org/obo/taxrank.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Taxonomic rank vocabulary",
       "details": "A vocabulary of taxonomic ranks (species, family, phylum, etc)",
       "prefix": "http://purl.obolibrary.org/obo/TAXRANK_"
@@ -2123,7 +2123,7 @@
     {
       "name": "TGMA",
       "file": "http://purl.obolibrary.org/obo/tgma.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Mosquito gross anatomy ontology",
       "details": "A structured controlled vocabulary of the anatomy of mosquitoes.",
       "prefix": "http://purl.obolibrary.org/obo/TGMA_"
@@ -2131,7 +2131,7 @@
     {
       "name": "TO",
       "file": "http://purl.obolibrary.org/obo/to.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Plant Trait Ontology",
       "details": "A controlled vocabulary to describe phenotypic traits in plants.",
       "prefix": "http://purl.obolibrary.org/obo/TO_"
@@ -2147,7 +2147,7 @@
     {
       "name": "TTO",
       "file": "http://purl.obolibrary.org/obo/tto.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Teleost taxonomy ontology",
       "details": "An ontology covering the taxonomy of teleosts (bony fish)",
       "prefix": "http://purl.obolibrary.org/obo/TTO_"
@@ -2163,7 +2163,7 @@
     {
       "name": "UBERON",
       "file": "http://purl.obolibrary.org/obo/uberon.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Uberon multi-species anatomy ontology",
       "details": "An integrated cross-species anatomy ontology covering animals and bridging multiple species-specific ontologies",
       "prefix": "http://purl.obolibrary.org/obo/UBERON_"
@@ -2171,7 +2171,7 @@
     {
       "name": "UNIMOD",
       "file": "http://www.unimod.org/obo/unimod.obo",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Unimod protein modification database for mass spectrometry",
       "details": "Unimod is a community supported, comprehensive database of protein modifications for mass spectrometry applications. That is, accurate and verifiable values, derived from elemental compositions, for the mass differences introduced by all types of natural and artificial modifications. Other important information includes any mass change, (neutral loss), that occurs during MS/MS analysis, an d site specificity, (which residues are susceptible to modification and any constraints on the position of the modification within the protein or peptide).",
       "prefix": "http://purl.obolibrary.org/obo/UNIMOD_"
@@ -2195,7 +2195,7 @@
     {
       "name": "UPA",
       "file": "http://purl.obolibrary.org/obo/upa.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Unipathway",
       "details": "A manually curated resource for the representation and annotation of metabolic pathways",
       "prefix": "http://purl.obolibrary.org/obo/UPA_"
@@ -2211,7 +2211,7 @@
     {
       "name": "VALUESETS",
       "file": "https://w3id.org/linkml/valuesets/",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Value Sets",
       "details": "Comprehensive value sets across multiple domains including biological entities, data formats, geographic locations, chemical entities, anatomical structures, investigation metadata, clinical information, and specialized scientific domains. This is derived from the LinkML representation, with each value set represented as a class, with permissible values as subclasses",
       "prefix": "https://w3id.org/linkml/valuesets/"
@@ -2219,7 +2219,7 @@
     {
       "name": "VARIO",
       "file": "https://variationontology.org/vario_download/VariO109.xml",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Variation Ontology",
       "details": "Variation Ontology, VariO, is an ontology for standardized, systematic description of effects, consequences and mechanisms of variations.",
       "prefix": ""
@@ -2235,7 +2235,7 @@
     {
       "name": "VO",
       "file": "http://purl.obolibrary.org/obo/vo.owl",
-      "version": "2026-11-23",
+      "version": "2026-11-30",
       "description": "Vaccine Ontology",
       "details": "VO is a biomedical ontology in the domain of vaccine and vaccination.",
       "prefix": "http://purl.obolibrary.org/obo/VO_"
@@ -2243,7 +2243,7 @@
     {
       "name": "VSAO",
       "file": "http://purl.obolibrary.org/obo/vsao.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Vertebrate Skeletal Anatomy Ontology-",
       "details": "Vertebrate skeletal anatomy ontology.",
       "prefix": "http://purl.obolibrary.org/obo/VSAO_"
@@ -2259,7 +2259,7 @@
     {
       "name": "VTO",
       "file": "http://purl.obolibrary.org/obo/vto.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Vertebrate Taxonomy Ontology",
       "details": "Comprehensive hierarchy of extinct and extant vertebrate taxa.",
       "prefix": "http://purl.obolibrary.org/obo/VTO_"
@@ -2267,7 +2267,7 @@
     {
       "name": "WBBT",
       "file": "http://purl.obolibrary.org/obo/wbbt.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "C. elegans Gross Anatomy Ontology",
       "details": "A structured controlled vocabulary of the anatomy of <i>Caenorhabditis elegans</i>.",
       "prefix": "http://purl.obolibrary.org/obo/WBBT_"
@@ -2299,7 +2299,7 @@
     {
       "name": "XAO",
       "file": "http://purl.obolibrary.org/obo/xao.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Xenopus Anatomy Ontology",
       "details": "XAO represents the anatomy and development of the African frogs Xenopus laevis and tropicalis.",
       "prefix": "http://purl.obolibrary.org/obo/XAO_"
@@ -2307,7 +2307,7 @@
     {
       "name": "XCO",
       "file": "http://purl.obolibrary.org/obo/xco.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "Experimental condition ontology",
       "details": "Conditions under which physiological and morphological measurements are made both in the clinic and in studies involving humans or model organisms.",
       "prefix": "http://purl.obolibrary.org/obo/XCO_"
@@ -2315,7 +2315,7 @@
     {
       "name": "XLMOD",
       "file": "http://purl.obolibrary.org/obo/xlmod.owl",
-      "version": "2026-11-27",
+      "version": "2026-12-05",
       "description": "HUPO-PSI cross-linking and derivatization reagents controlled vocabulary",
       "details": "A structured controlled vocabulary for cross-linking reagents used with proteomics mass spectrometry.",
       "prefix": "http://purl.obolibrary.org/obo/XLMOD_"

@@ -391,7 +391,7 @@ class CvTermHelper(BaseCvTermHelper):
         parent_cv_term: None | ParentCvTerm = None,
         allow_synonym_search: bool = False,
         allow_obsoletes: bool = True,
-    ) -> tuple[bool, str]:
+    ) -> tuple[bool, None | str]:
         if not cv_term.accession or not cv_term.name or not cv_term.source:
             message = f"Invalid cv term [{cv_term.source}, {cv_term.accession}, {cv_term.name}]"
             logger.error(message)
@@ -509,7 +509,7 @@ class CvTermHelper(BaseCvTermHelper):
                             accession,
                             cv_term.name,
                         )
-                    self.search_cache[key] = (True, None)
+                    self.search_cache[key] = (True, "")
                     return self.search_cache[key]
                 if not parent_cv_term:
                     self.search_cache[key] = (

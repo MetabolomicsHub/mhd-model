@@ -568,29 +568,26 @@ MS_ANNOUNCEMENT_FILE_PROFILE_v1_0 = JsonProfile(
                 ),
             ],
         ),
-        "$.reported_molecular_entities[*]": FieldRequirement(
+        "$.reported_molecular_entities[*].database_identifiers[*]": FieldRequirement(
             description="Molecular entity identifier must be a child of "
             "[EDAM, EDAM:data_2894, Compound accession]",
             code="ms-reported_molecular_entities-identifiers-0010",
-            value_constraint=constraints.CollectionConstraint(
-                item_value_jsonpath_list=["database_identifiers[*]"],
-                item_value_match_constraint=constraints.ConstraintGroup(
-                    join_operator="or",
-                    constraints=[
-                        constraints.StringEnumConstraint(
-                            json_path="source", options=["ILX", "wikidata"]
-                        ),
-                        constraints.ParentCVTermConstraint(
-                            parent_cv_terms=[
-                                BaseCvTerm(
-                                    cv_label="EDAM",
-                                    cv_accession="EDAM:data_2894",
-                                    name="Compound accession",
-                                )
-                            ]
-                        ),
-                    ],
-                ),
+            value_constraint=constraints.ConstraintGroup(
+                join_operator="or",
+                constraints=[
+                    constraints.StringEnumConstraint(
+                        json_path="source", options=["ILX", "wikidata"]
+                    ),
+                    constraints.ParentCVTermConstraint(
+                        parent_cv_terms=[
+                            BaseCvTerm(
+                                cv_label="EDAM",
+                                cv_accession="EDAM:data_2894",
+                                name="Compound accession",
+                            )
+                        ]
+                    ),
+                ],
             ),
         ),
         "$.repository_metadata_file_list[*].format": FieldRequirement(

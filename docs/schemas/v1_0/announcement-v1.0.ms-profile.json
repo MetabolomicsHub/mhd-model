@@ -901,39 +901,33 @@
         }
       ]
     },
-    "$.reported_molecular_entities[*]": {
+    "$.reported_molecular_entities[*].database_identifiers[*]": {
       "code": "ms-reported_molecular_entities-identifiers-0010",
       "description": "Molecular entity identifier must be a child of [EDAM, EDAM:data_2894, Compound accession]",
       "enforcement_level": "required",
       "value_constraint": {
-        "type": "items-count",
-        "item_value_jsonpath_list": [
-          "database_identifiers[*]"
+        "type": "group",
+        "constraints": [
+          {
+            "type": "string-enum",
+            "json_path": "source",
+            "options": [
+              "ILX",
+              "wikidata"
+            ]
+          },
+          {
+            "type": "parent-cv-term",
+            "parent_cv_terms": [
+              {
+                "cv_label": "EDAM",
+                "cv_accession": "EDAM:data_2894",
+                "name": "Compound accession"
+              }
+            ]
+          }
         ],
-        "item_value_match_constraint": {
-          "type": "group",
-          "constraints": [
-            {
-              "type": "string-enum",
-              "json_path": "source",
-              "options": [
-                "ILX",
-                "wikidata"
-              ]
-            },
-            {
-              "type": "parent-cv-term",
-              "parent_cv_terms": [
-                {
-                  "cv_label": "EDAM",
-                  "cv_accession": "EDAM:data_2894",
-                  "name": "Compound accession"
-                }
-              ]
-            }
-          ],
-          "join_operator": "or"
-        }
+        "join_operator": "or"
       }
     },
     "$.repository_metadata_file_list[*].format": {

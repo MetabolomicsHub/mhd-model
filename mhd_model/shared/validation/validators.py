@@ -4,13 +4,13 @@ import abc
 import logging
 import pathlib
 from ftplib import FTP
-from typing import Any
+from typing import Any, cast
 from urllib.parse import urlparse
 
 import bioregistry
 import httpx2
 import jsonschema
-import reachable
+from reachable import client as reachable_client
 from pydantic import BaseModel, ValidationError
 
 from mhd_model.shared.base import CvTerm, CvTermKeyValue, CvTermValue
@@ -50,7 +50,9 @@ class BaseProfileValidator(abc.ABC):
     def __init__(self, cv_term_helper: BaseCvTermHelper) -> None:
         self.cv_term_helper = cv_term_helper
 
-    def is_accessible_url(self, url: str) -> bool:
+    def is_accessible_url(self, url: None | str) -> bool:
+        if not url:
+            return False
         try:
             result = httpx2.head(url, timeout=5)
             if result.status_code == 404:
@@ -125,8 +127,8 @@ class BaseProfileValidator(abc.ABC):
                         source = data.accession.split(":")[0]
                         data.source = source
                     url = self.cv_term_helper.get_uri(cv_term=data)
-                    acessible = self.is_accessible_url(url=url)
-                    if acessible:
+                    accessible = self.is_accessible_url(url=url)
+                    if accessible:
                         return None
                     error = jsonschema.ValidationError(
                         message=f"{data.accession} is not accessible",
@@ -237,7 +239,7 @@ class AllowedCvTermValidator(BaseProfileValidator):
         except ValidationError as ex:
             ex.errors()
 
-        validator: AllowedCvTerms = profile_validation
+        validator: AllowedCvTerms = cast(AllowedCvTerms, profile_validation)
 
         for term in validator.cv_terms:
             if (
@@ -687,7 +689,7 @@ class AccessibleCompactURIValidator(BaseProfileValidator):
         self,
         cv_term_helper: BaseCvTermHelper,
         ftp_client_pool: dict[str, FTP],
-        url_client: reachable.client.Client,
+        url_client: reachable_client.Client,
     ) -> None:
         super().__init__(cv_term_helper)
         self.ftp_client_pool = ftp_client_pool
